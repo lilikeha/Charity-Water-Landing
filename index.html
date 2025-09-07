@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charity: Water - Turn Activism Into Action</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="margin:0; font-family: Arial, sans-serif; background-color:#fdf6e3;">
+
+  <!-- Header / Logo -->
+  <header style="background-color:#003366; padding:15px; text-align:left;">
+    <img src="logo.png" alt="Charity Water Logo" style="height:30px;">
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+  <div class="hero-right">
+    <!-- White text -->
+    <div class="hero-overlay">
+      <h1>Turn Activism Into Action</h1>
+      <p>
+        Fund clean water projects with full transparency, and watch your impact ripple across the globe.
+      </p>
+    </div>
+
+    <!-- Donation Box -->
+    <div class="donation-box">
+      <!-- Tabs -->
+      <div class="tab-container">
+        <button id="onceBtn" class="tab-btn active">Once</button>
+        <button id="monthlyBtn" class="tab-btn">Monthly</button>
+      </div>
+
+      <div class="donation-header">
+        <p>CHOOSE AMOUNT</p>
+      </div>
+
+      <!-- Amount Buttons -->
+      <div class="donation-grid">
+        <button class="donation-amount-btn">$20 USD</button>
+        <button class="donation-amount-btn">$40 USD</button>
+        <button class="donation-amount-btn">$100 USD</button>
+        <button class="donation-amount-btn">Other</button>
+      </div>
+
+      <!-- Donate Button -->
+      <button class="donate-btn">DONATE TODAY</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer style="text-align:center; padding:20px; font-size:0.9em; color:#555;">
+    © 2025 Charity: Water Supporter. All rights reserved.
+  </footer>
+
+</body>
+<script>
+  const onceBtn = document.getElementById('onceBtn');
+  const monthlyBtn = document.getElementById('monthlyBtn');
+
+  onceBtn.addEventListener('click', () => {
+    onceBtn.classList.add('active');
+    monthlyBtn.classList.remove('active');
+  });
+
+  monthlyBtn.addEventListener('click', () => {
+    monthlyBtn.classList.add('active');
+    onceBtn.classList.remove('active');
+  });
+</script>
+</html>

@@ -1,0 +1,170 @@
+/* Blank stylesheet for Charity Water Landing Page */
+
+* {
+	font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
+}
+
+header {
+	background-color: #003366;
+}
+
+/* Add logo selector if needed */
+.logo {
+	background-color: #003366;
+}
+
+h1 {
+	color: #fff7e1;
+	font-size: 40.2px;
+}
+
+h1 + p {
+	color: #fff7e1;
+	font-size: 23.8px;
+}
+
+/* Hero full screen */
+.hero {
+  background: url('image.jpg') center/cover no-repeat;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* keep content on the right */
+  align-items: center;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+/* Right column (text + donation box stacked) */
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center text + box horizontally */
+  max-width: 500px;
+}
+
+/* White text */
+.hero-overlay {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.hero-overlay h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #fff7e1;
+}
+
+.hero-overlay p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin: 15px 0;
+  color: #fff7e1;
+}
+
+/* Donation box (unchanged from before) */
+.donation-box {
+  background-color: #fed8c1;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+
+/* Donation grid layout */
+.donation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Donation amount buttons */
+.donation-amount-btn {
+  background-color: #fff7e1;
+  color: #003366;
+  font-size: 20.6px;
+  width: 173.6px;
+  height: 58.4px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.donation-amount-btn:hover {
+  background-color: #ffeab5;
+}
+
+.donation-header {
+  background-color: #003366;
+  color: #fff7e1;
+  width: calc(100% + 50px);   /* full width accounting for parent padding */
+  margin-left: -25px;         /* pull left */
+  margin-right: -25px;        /* pull right */
+  margin-bottom: 10px;        /* ⬅ space below */
+  height: 40px;               /* slightly taller for balance */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.3em;
+}
+
+
+.donate-btn {
+	background-color: #003366;
+	color: #fff7e1;
+	font-size: 27.5px;
+	width: 297.7px;
+	height: 44.8px;
+	border: none;
+  	border-radius: 5px;
+}
+
+.choose-amount-box p {
+	font-size: 18px;
+}
+
+.choose-amount-box {
+	width: 443.1px;
+	height: 47.4px;
+}
+
+.donation-box {
+	width: 342.8px;
+	height: 277.5px;
+}
+
+.tab-container {
+  display: flex;
+  width: 100%;       /* make container stretch full width of parent */
+}
+
+.tab-btn {
+  flex: 1;           /* each button takes equal space */
+  padding: 15px;     /* make taller for a “tab” feel */
+  border: none;
+  font-weight: bold;
+  font-size: 15px;
+  background-color: transparent;
+  position: relative;
+  z-index: 1;
+  color: #003366;
+  cursor: pointer;
+}
+
+/* Highlight box */
+.tab-btn.active::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff7e1;
+  border-radius: 5px 5px 0 0; /* round only top corners for tab effect */
+  z-index: -1; /* goes behind text */
+}
